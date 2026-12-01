@@ -2,8 +2,6 @@
 
 A full-stack food ordering app in the style of DoorDash. Users can browse restaurants and menus, add dishes to a cart, and check out.
 
-<!-- Demo: add a screenshot or GIF here -->
-
 ## Features
 
 - **Sign up and log in**: Spring Security with form login and password hashing.
